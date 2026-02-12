@@ -1,0 +1,79 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter-VariableFont_slnt,wght.ttf') format('truetype');
+}
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+}
+
+body {
+  background-color: var(--grey-900);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--white);
+}
+.card {
+  background-color: var(--grey-800);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 380px;
+  width: 100%;
+}
+
+.avatar {
+  width: 88px;
+  border-radius: 50%;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.location {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.bio {
+  font-size: 14px;
+  margin-bottom: 24px;
+  color: var(--white);
+  opacity: 0.8;
+}
+.links-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Espacio entre botones */
+}
+
+/* Estilo de cada botón individual */
+.social-link {
+  background-color: var(--grey-700);
+  color: var(--white);
+  text-decoration: none; /* Quita el subrayado azul */
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: all 0.3s ease; /* Para que el cambio de color sea suave */
+}
+
+/* EFECTO HOVER: Cuando pasas el ratón por encima */
+.social-link:hover {
+  background-color: var(--green);
+  color: var(--grey-900);
+}
